@@ -1,6 +1,16 @@
 ### Configuration:
 
-In you Eve.rb file you should add the Twitter API keys and uncomment the applicable lines or the :Twitter plugin will not work.
+In you Eve.rb file you should add the [Twitter API keys](https://dev.twitter.com/) and uncomment the applicable lines or the :Twitter plugin will not work. This is where you would add them:
+```ruby
+   c.plugins.options[Cinch::Plugins::Twitter] = {
+   access_keys: {
+   consumer_key: "key",
+   consumer_secret: "key",
+   oauth_token: "key",
+   oauth_token_secret: "key"
+    }
+  }
+```
 
 ### Initializing:
 
