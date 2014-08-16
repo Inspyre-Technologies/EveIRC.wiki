@@ -12,7 +12,7 @@ All of these dependencies are available on Ruby 1.9+ out of the box.
 
 ***Required Eve Plugins/Helpers:***
 
- - CheckIgnore
+ - [CheckIgnore (Helper)](https://github.com/Namasteh/Eve-Bot/blob/master/lib/plugins/config/check_ignore.rb)
 
 Without this helper, the bot will throw an exception saying that *check_ignore* is an unidentified method or variable. If you've removed this from the bot, please put it back. If you're using just this plugin for your own bot, please check out the cinch-coinquery gem instead.
 
