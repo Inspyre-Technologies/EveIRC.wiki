@@ -1,4 +1,3 @@
-
 ***Configuration:***
 
 For this plugin to operate it requires a dependancy to be installed.
@@ -19,7 +18,7 @@ Finally in the configuration section of Eve.rb put this:
 
     c.plugins.options[Cinch::Plugins::Wolfram] = { key: 'foo' }
 
-The only thing that **must** be edited out of these lines is c.plugins.options and you must change the 'foo' to **your** Wolfram|Alpha API key, which you can get from [this website][1]. **You can not use the plugin if this option is not configured properly!**
+The only thing that **must** be edited out of these lines is c.plugins.options and you must change the 'foo' to **your** Wolfram|Alpha API key, which you can get from [this website](https://developer.wolframalpha.com/portal/apisignup.html). **You can not use the plugin if this option is not configured properly!**
 
 ***Usage:***
 
