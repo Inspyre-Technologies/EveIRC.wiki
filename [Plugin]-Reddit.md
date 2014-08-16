@@ -7,7 +7,7 @@ The *Reddit* plugin allows users to query Reddit for useful information such as 
  - JSON*
  - OpenURI*
  - CGI*
- - [ActionView][2]
+ - [ActionView](http://rubygems.org/gems/actionview)
  - Date*
 
 In order for this plugin to work at all you will need to already have these dependencies installed or you need to install them before trying to load the plugin. Dependencies marked with a * are already available out-of-the-box on at least Ruby 1.9.
