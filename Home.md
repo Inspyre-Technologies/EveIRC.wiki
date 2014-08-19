@@ -9,6 +9,7 @@ Welcome to the Eve-Bot Wiki! Here you can find all the information you need to r
 ### Plugins
 * [CoinQuery](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-CoinQuery)
 * [FourChan](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-FourChan)
+* [Fun](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-Fun)
 * [LastFM](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-LastFM)
 * [Memo](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-Memo)
 * [PrivateCp](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-PrivateCp)
