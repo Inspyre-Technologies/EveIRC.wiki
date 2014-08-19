@@ -18,3 +18,4 @@ Welcome to the Eve-Bot Wiki! Here you can find all the information you need to r
 * [UserInfo](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-UserInfo)
 * [WolframAlpha](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-WolframAlpha)
 * [WordGame](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-WordGame)
+* [YouTube](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-YouTube)
