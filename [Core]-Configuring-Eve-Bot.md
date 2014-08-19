@@ -31,3 +31,5 @@ c.channels = ["#Eve",
 * c.nick: In the c.nick field you want to enter the nick that you want Eve-Bot to connect under. It is highly advised that you register the nick before connecting that bot, for a seamless flow into operation.
 * c.user: In the c.user field you want to enter what you want for the user info of the bot. You can leave this as is or put something else there.
 * c.realname: **DO NOT CHANGE THIS FIELD**
+
+You are now ready [add yourself as master](https://github.com/Namasteh/Eve-Bot/wiki/%5BCore%5D-Adding-Yourself-as-Master).
