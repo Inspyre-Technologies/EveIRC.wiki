@@ -4,6 +4,7 @@ Welcome to the Eve-Bot Wiki! Here you can find all the information you need to r
 1. [Framework Installation](https://github.com/Namasteh/Eve-Bot/wiki/%5BCore%5D-Installation-of-Framework)
 1. [Dependency Installation](https://github.com/Namasteh/Eve-Bot/wiki/%5BCore%5D-Installation-of-Dependencies)
 1. [Configuring Eve-Bot](https://github.com/Namasteh/Eve-Bot/wiki/%5BCore%5D-Configuring-Eve-Bot)
+1. [Adding Yourself as Master](https://github.com/Namasteh/Eve-Bot/wiki/%5BCore%5D-Adding-Yourself-as-Master)
 
 ### Plugins
 * [CoinQuery](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-CoinQuery)
