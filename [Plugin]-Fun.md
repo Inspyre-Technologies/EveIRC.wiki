@@ -18,7 +18,7 @@ In order for this plugin to work it needs to be loaded into Eve-Bot. It should b
 
 * At the end of plugins.rb put this:
 ```ruby
-require_relative "../lib/plugins/fun.rb
+require_relative "../lib/plugins/fun.rb"
 ```
 * In the c.plugins section of Eve.rb put this:
 ```ruby
