@@ -43,4 +43,4 @@ In order to even get the core of the bot going you need to install Ruby, RVM, Ru
 
 `gem install cinch`
 
-Now that you are done installing Ruby, RVM, RubyGems, and the Cinch Framework you are ready to move onto installing the dependencies.
+Now that you are done installing Ruby, RVM, RubyGems, and the Cinch Framework you are ready to move onto [installing the dependencies](https://github.com/Namasteh/Eve-Bot/wiki/%5BCore%5D-Installation-of-Dependencies).
