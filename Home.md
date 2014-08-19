@@ -1,1 +1,19 @@
-Welcome to the Eve-Bot wiki!
+Welcome to the Eve-Bot Wiki! Here you can find all the information you need to run Eve-Bot.
+
+### Installation and Configuration
+1. [Framework Installation](https://github.com/Namasteh/Eve-Bot/wiki/%5BCore%5D-Installation-of-Framework)
+1. [Dependency Installation](https://github.com/Namasteh/Eve-Bot/wiki/%5BCore%5D-Installation-of-Dependencies)
+1. [Configuring Eve-Bot](https://github.com/Namasteh/Eve-Bot/wiki/%5BCore%5D-Configuring-Eve-Bot)
+
+### Plugins
+* [CoinQuery](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-CoinQuery)
+* [FourChan](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-FourChan)
+* [LastFM](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-LastFM)
+* [Memo](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-Memo)
+* [PrivateCp](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-PrivateCp)
+* [Reddit](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-Reddit)
+* [Tag](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-Tag)
+* [Twitter](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-Twitter)
+* [UserInfo](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-UserInfo)
+* [WolframAlpha](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-WolframAlpha)
+* [WordGame](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-WordGame)
