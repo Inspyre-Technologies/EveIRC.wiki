@@ -16,6 +16,7 @@ Welcome to the Eve-Bot Wiki! Here you can find all the information you need to r
 * [Tag](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-Tag)
 * [Twitter](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-Twitter)
 * [UserInfo](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-UserInfo)
+* [Wikipedia](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-Wikipedia)
 * [WolframAlpha](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-WolframAlpha)
 * [WordGame](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-WordGame)
 * [YouTube](https://github.com/Namasteh/Eve-Bot/wiki/%5BPlugin%5D-YouTube)
