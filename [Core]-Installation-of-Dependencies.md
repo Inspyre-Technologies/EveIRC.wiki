@@ -3,7 +3,7 @@ If you are at this page before installing Ruby, RVM, RubyGems, and the Cinch IRC
 ### Easy Install
 If you are looking to get the full featured bot, with every plugin running you can run the following command to install all of the required gems:
 
-`gem install nokogiri cinch-toolbox oj twitter mechanize time-lord wolfram-alpha redis calc`
+`gem install nokogiri cinch-toolbox oj twitter mechanize time-lord wolfram-alpha redis calc actionview`
 
 ### Picky Install
 If you don't want the full featured bot, I would still recommend following the Easy Install directions as you will need those dependencies should you decide to run certain plugins. However, you can go through each of the plugins that you want and decide which ones will better suit your uses and visit their wiki pages to know what dependencies you need to install.
