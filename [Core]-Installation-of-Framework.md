@@ -33,7 +33,7 @@ In order to even get the core of the bot going you need to install Ruby, RVM, Ru
 
 8.) Now, you need to tell the system what version to use by default:
 
-`rvm use ruby -default`
+`rvm use ruby --default`
 
 9.) You need to install RubyGems:
 
