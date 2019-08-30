@@ -14,3 +14,5 @@ The Yourls plugin will allow users on IRC to have the bot send shortened URLs to
 
 <MSG:#Lobby> <@Eve> Taylor sent this link: <shortened_url>
 ```
+
+**_Information/the existence of this plugin is subject (and likely) to change!!_**
