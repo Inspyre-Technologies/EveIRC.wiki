@@ -6,3 +6,11 @@ The Yourls plugin will allow users on IRC to have the bot send shortened URLs to
 * Will only work on channels the bot owner adds to the configuration (to avoid upsetting channel owners who dislike shortened URLs
 * Set an auto-expiration time on shortened URLs
 * Create custom keywords in your shortened URLs!
+
+## Usage
+
+```irc
+<PRIVMSG:Eve> <Taylor> !yourls #lobby -t 30m <long_url>
+
+<MSG:#Lobby> <@Eve> Taylor sent this link: <shortened_url>
+```
