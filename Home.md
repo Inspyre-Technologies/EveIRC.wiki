@@ -1,5 +1,7 @@
 Welcome to the Eve-Bot Wiki! Here you can find all the information you need to run Eve-Bot.
 
+**eveIRC 6.9: link**
+
 ### Installation and Configuration
 1. [Framework Installation](https://github.com/Namasteh/Eve-Bot/wiki/%5BCore%5D-Installation-of-Framework)
 1. [Dependency Installation](https://github.com/Namasteh/Eve-Bot/wiki/%5BCore%5D-Installation-of-Dependencies)
