@@ -1,6 +1,10 @@
-Welcome to the Eve-Bot Wiki! Here you can find all the information you need to run Eve-Bot.
+***
+**eveIRC 6.9:** _**None** of the information found on this page is likely to be relevant to the eveIRC 6.9 pre-release. You can however get started with this pre-release on it's_ [wiki page](https://github.com/Inspyre-Technologies/EveIRC/wiki/%5B6.10rc%5D---Pre-Release)
 
-**eveIRC 6.9: link**
+***
+
+
+Welcome to the Eve-Bot Wiki! Here you can find all the information you need to run Eve-Bot.
 
 ### Installation and Configuration
 1. [Framework Installation](https://github.com/Namasteh/Eve-Bot/wiki/%5BCore%5D-Installation-of-Framework)
