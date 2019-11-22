@@ -1,5 +1,5 @@
 ***
-**eveIRC 6.10:** _**None** of the information found on this page is likely to be relevant to the eveIRC 6.9 pre-release. You can however get started with this pre-release on it's_ [wiki page](https://github.com/Inspyre-Technologies/EveIRC/wiki/%5B6.10rc%5D---Pre-Release)
+**eveIRC 6.10:** _**None** of the information found on this page is likely to be relevant to the eveIRC 6.10 pre-release. You can however get started with this pre-release on it's_ [wiki page](https://github.com/Inspyre-Technologies/EveIRC/wiki/%5B6.10rc%5D---Pre-Release)
 
 ***
 
